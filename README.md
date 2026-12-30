@@ -119,6 +119,8 @@ More for learners: the [student guide](docs/STUDENT-GUIDE.md) and [how to count 
 
 LearnQuick also runs in a browser, with nothing to install. It has the same lessons and trainers. The built-in voice and the Netflix import are in the desktop app only: in the browser, LearnQuick speaks with the Spanish voices your system has.
 
+The quickest way is to open **[LearnQuick in your browser](https://fredplusplus10.github.io/learnquickES/app/)**: nothing to download. To run it from a folder on your computer instead:
+
 1. At the top of this page, click **Code → Download ZIP** and extract it.
 2. Double-click **`LearnQuick.html`**.
 
