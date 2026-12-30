@@ -10,7 +10,7 @@
 
 ## Download
 
-**Latest version: 1.4.6.** It is free, and you do not need a GitHub account.
+**Latest version: 1.4.6.** It is free, and you do not need a GitHub account. To send LearnQuick to someone, share its download page: **[fredplusplus10.github.io/learnquickES](https://fredplusplus10.github.io/learnquickES/)**.
 
 | | Windows 10 or 11 | Mac (macOS 14.4 or later, Apple Silicon or Intel) |
 | --- | --- | --- |
@@ -118,6 +118,8 @@ More for learners: the [student guide](docs/STUDENT-GUIDE.md) and [how to count 
 ## The web version
 
 LearnQuick also runs in a browser, with nothing to install. It has the same lessons and trainers. The built-in voice and the Netflix import are in the desktop app only: in the browser, LearnQuick speaks with the Spanish voices your system has.
+
+The quickest way is to open **[LearnQuick in your browser](https://fredplusplus10.github.io/learnquickES/app/)**: nothing to download. To run it from a folder on your computer instead:
 
 1. At the top of this page, click **Code → Download ZIP** and extract it.
 2. Double-click **`LearnQuick.html`**.
