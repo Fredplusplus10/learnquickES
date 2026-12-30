@@ -10,7 +10,7 @@
 
 ## Download
 
-**Latest version: 1.4.6.** It is free, and you do not need a GitHub account.
+**Latest version: 1.4.6.** It is free, and you do not need a GitHub account. To send LearnQuick to someone, share its download page: **[fredplusplus10.github.io/learnquickES](https://fredplusplus10.github.io/learnquickES/)**.
 
 | | Windows 10 or 11 | Mac (macOS 14.4 or later, Apple Silicon or Intel) |
 | --- | --- | --- |
